@@ -1,0 +1,7 @@
+﻿begin
+    if exists(select 1)
+        print N'中文 (括号) 测试';
+end
+go
+
+select 'it''s a test', (1 + 2);
